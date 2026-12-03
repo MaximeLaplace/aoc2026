@@ -1,7 +1,6 @@
 const grid = input.split('\n')
 
 let s = 0
-const visited = new Set()
 
 const findSquares = (i,j) => {
     let k=0
